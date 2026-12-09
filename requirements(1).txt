@@ -1,0 +1,4 @@
+pyTelegramBotAPI>=4.26,<5
+Flask>=3.0,<4
+openai>=1.60,<3
+gunicorn>=23,<24
